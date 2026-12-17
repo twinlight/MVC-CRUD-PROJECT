@@ -30,7 +30,6 @@ D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\scopedcss\bundle\StudentPortal.Web.styles.css
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\scopedcss\projectbundle\StudentPortal.Web.bundle.scp.css
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\compressed\flzu5islsp-{0}-rjdcloqhyr-rjdcloqhyr.gz
-D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\compressed\79qurcu2x8-{0}-fja812lk7l-fja812lk7l.gz
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\compressed\rdh43lo3ex-{0}-b9sayid5wm-b9sayid5wm.gz
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\compressed\m8ekbl2zlh-{0}-61n19gt1b8-61n19gt1b8.gz
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\compressed\c8iu5r6yz8-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
@@ -242,3 +241,5 @@ D:\MVC-CRUD-PROJECT\StudentPortal.Web\bin\Debug\net10.0\runtimes\win-arm64\nativ
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
 D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\StudentPortal.Web.csproj.AssemblyReference.cache
+D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\StudentPortal.Web.sourcelink.json
+D:\MVC-CRUD-PROJECT\StudentPortal.Web\obj\Debug\net10.0\compressed\79qurcu2x8-{0}-res0ms77ur-res0ms77ur.gz

@@ -11,52 +11,40 @@
       "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\students\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\students\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\subject\\addsubject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\subject\\addsubject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\students\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\students\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\models\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:models\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\models\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:models\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\models\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:models\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\migrations\\20261214072830_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:migrations\\20261214072830_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|d:\\mvc-crud-project\\studentportal.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9CFDCDD6-C0D3-AD33-31CD-327532052C29}|StudentPortal.Web.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,11 +54,81 @@
       "DocumentGroups": [
         {
           "DockedHeight": 21,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Students\\Edit.cshtml",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T09:55:21.293Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SubjectController.cs",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Controllers\\SubjectController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SubjectController.cs",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Controllers\\SubjectController.cs",
+              "RelativeToolTip": "Controllers\\SubjectController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T09:40:12.556Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T09:28:16.156Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\List.cshtml",
+              "RelativeDocumentMoniker": "Views\\Students\\List.cshtml",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\List.cshtml",
+              "RelativeToolTip": "Views\\Students\\List.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T08:14:42.749Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Students\\Add.cshtml",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Add.cshtml",
+              "RelativeToolTip": "Views\\Students\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-16T05:54:02.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -80,65 +138,9 @@
               "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
               "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Controllers\\StudentsController.cs",
               "RelativeToolTip": "Controllers\\StudentsController.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAwwD0AAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwEkAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T08:37:00.913Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAA0AAABWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-14T10:20:20.974Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Add.cshtml",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Add.cshtml",
-              "RelativeDocumentMoniker": "Views\\Students\\Add.cshtml",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Add.cshtml",
-              "RelativeToolTip": "Views\\Students\\Add.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-14T08:39:14.155Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Views\\Students\\Edit.cshtml",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\Edit.cshtml",
-              "RelativeToolTip": "Views\\Students\\Edit.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAB4AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-14T10:42:12.29Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "List.cshtml",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\List.cshtml",
-              "RelativeDocumentMoniker": "Views\\Students\\List.cshtml",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Students\\List.cshtml",
-              "RelativeToolTip": "Views\\Students\\List.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-14T09:59:23.353Z",
+              "WhenOpened": "2026-12-16T05:03:46.121Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -150,119 +152,64 @@
               "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
               "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T06:58:15.696Z",
+              "WhenOpened": "2026-12-16T03:57:37.874Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T06:50:30.107Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "AddSubject.cshtml",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Subject\\AddSubject.cshtml",
+              "RelativeDocumentMoniker": "Views\\Subject\\AddSubject.cshtml",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Subject\\AddSubject.cshtml",
+              "RelativeToolTip": "Views\\Subject\\AddSubject.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-15T04:03:18.785Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-14T07:19:49.515Z",
+              "WhenOpened": "2026-12-16T09:51:32.43Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Home\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Views\\Home\\Privacy.cshtml",
-              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-15T04:03:24.711Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "AddStudentViewModel.cs",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Models\\AddStudentViewModel.cs",
-              "RelativeDocumentMoniker": "Models\\AddStudentViewModel.cs",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Models\\AddStudentViewModel.cs",
-              "RelativeToolTip": "Models\\AddStudentViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T09:11:43.736Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "Student.cs",
               "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Models\\Entities\\Student.cs",
               "RelativeDocumentMoniker": "Models\\Entities\\Student.cs",
               "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Models\\Entities\\Student.cs",
               "RelativeToolTip": "Models\\Entities\\Student.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T07:05:03.791Z",
+              "WhenOpened": "2026-12-16T04:23:11.395Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddStudentViewModel.cs",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Models\\AddStudentViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\AddStudentViewModel.cs",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Models\\AddStudentViewModel.cs",
+              "RelativeToolTip": "Models\\AddStudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:09:42.785Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T06:50:11.423Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "20261214072830_Initial Migration.cs",
-              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Migrations\\20261214072830_Initial Migration.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261214072830_Initial Migration.cs",
-              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\Migrations\\20261214072830_Initial Migration.cs",
-              "RelativeToolTip": "Migrations\\20261214072830_Initial Migration.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAqwAsAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T07:28:30.208Z",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\MVC-CRUD-PROJECT\\StudentPortal.Web\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-16T04:15:01.713Z",
               "OwnerCaption": "%2"
             }
           ]

@@ -27,6 +27,8 @@ namespace StudentPortal.Web.Controllers
                 Name = viewModel.Name,
                 Email = viewModel.Email,
                 PhoneNumber = viewModel.PhoneNumber,
+                DateOfBirth = viewModel.DateOfBirth,
+                Gender = viewModel.Gender,
                 Subscribed = viewModel.Subscribed
             };
             await dbContext.Students.AddAsync(student);
@@ -37,7 +39,7 @@ namespace StudentPortal.Web.Controllers
         [HttpGet]
         public async Task<IActionResult> List()
         {
-          var students =  await dbContext.Students.ToListAsync();
+            var students = await dbContext.Students.ToListAsync();
 
             return View(students);
         }
@@ -45,7 +47,7 @@ namespace StudentPortal.Web.Controllers
         [HttpGet]
         public async Task<IActionResult> Edit(Guid id)
         {
-           var student = await dbContext.Students.FindAsync(id);
+            var student = await dbContext.Students.FindAsync(id);
 
             return View(student);
         }
@@ -53,26 +55,30 @@ namespace StudentPortal.Web.Controllers
         [HttpPost]
         public async Task<IActionResult> Edit(Student viewModel)
         {
-          var student =  await dbContext.Students.FindAsync(viewModel.Id);
+            var student = await dbContext.Students.FindAsync(viewModel.Id);
 
             if (student is not null)
             {
                 student.Name = viewModel.Name;
                 student.Email = viewModel.Email;
                 student.PhoneNumber = viewModel.PhoneNumber;
+                student.DateOfBirth = viewModel.DateOfBirth;
+                student.Gender = viewModel.Gender;
                 student.Subscribed = viewModel.Subscribed;
                 await dbContext.SaveChangesAsync();
             }
 
-            return RedirectToAction("List", "Students"); 
+            return RedirectToAction("List", "Students");
         }
 
         [HttpPost]
 
         public async Task<IActionResult> Delete(Student viewModel)
         {
-            var student = await dbContext.Students.AsNoTracking().
-                FirstOrDefaultAsync(x => x.Id == viewModel.Id);
+            var student = await dbContext.Students
+                .AsNoTracking()
+                .FirstOrDefaultAsync(x => x.Id == viewModel.Id);
+                
 
             if (student is not null)
             {
